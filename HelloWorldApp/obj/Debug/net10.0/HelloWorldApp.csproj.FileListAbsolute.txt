@@ -1,0 +1,15 @@
+/Users/timrenfroe/Development/ClaudeCode/HelloWorld/HelloWorldApp/bin/Debug/net10.0/HelloWorldApp
+/Users/timrenfroe/Development/ClaudeCode/HelloWorld/HelloWorldApp/bin/Debug/net10.0/HelloWorldApp.deps.json
+/Users/timrenfroe/Development/ClaudeCode/HelloWorld/HelloWorldApp/bin/Debug/net10.0/HelloWorldApp.runtimeconfig.json
+/Users/timrenfroe/Development/ClaudeCode/HelloWorld/HelloWorldApp/bin/Debug/net10.0/HelloWorldApp.dll
+/Users/timrenfroe/Development/ClaudeCode/HelloWorld/HelloWorldApp/bin/Debug/net10.0/HelloWorldApp.pdb
+/Users/timrenfroe/Development/ClaudeCode/HelloWorld/HelloWorldApp/obj/Debug/net10.0/HelloWorldApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/timrenfroe/Development/ClaudeCode/HelloWorld/HelloWorldApp/obj/Debug/net10.0/HelloWorldApp.AssemblyInfoInputs.cache
+/Users/timrenfroe/Development/ClaudeCode/HelloWorld/HelloWorldApp/obj/Debug/net10.0/HelloWorldApp.AssemblyInfo.cs
+/Users/timrenfroe/Development/ClaudeCode/HelloWorld/HelloWorldApp/obj/Debug/net10.0/HelloWorldApp.csproj.CoreCompileInputs.cache
+/Users/timrenfroe/Development/ClaudeCode/HelloWorld/HelloWorldApp/obj/Debug/net10.0/HelloWorldApp.sourcelink.json
+/Users/timrenfroe/Development/ClaudeCode/HelloWorld/HelloWorldApp/obj/Debug/net10.0/HelloWorldApp.dll
+/Users/timrenfroe/Development/ClaudeCode/HelloWorld/HelloWorldApp/obj/Debug/net10.0/refint/HelloWorldApp.dll
+/Users/timrenfroe/Development/ClaudeCode/HelloWorld/HelloWorldApp/obj/Debug/net10.0/HelloWorldApp.pdb
+/Users/timrenfroe/Development/ClaudeCode/HelloWorld/HelloWorldApp/obj/Debug/net10.0/HelloWorldApp.genruntimeconfig.cache
+/Users/timrenfroe/Development/ClaudeCode/HelloWorld/HelloWorldApp/obj/Debug/net10.0/ref/HelloWorldApp.dll
